@@ -36,7 +36,7 @@ Dores:
 * Incerteza sobre quais produtos devem receber reposição;
 * Risco de investir dinheiro em produtos com baixa saída.
 
-##Outros links do projeto
+## Outros links do projeto
 frontend: https://github.com/jhonatanlps/frontend-clotho
 miro: https://miro.com/app/board/uXjVGprGIJA=/
 figma: https://www.figma.com/design/MQINi5NHgbH3Yx5sOpqdNo/Untitled?node-id=0-1&p=f
