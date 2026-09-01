@@ -13,16 +13,16 @@ Pequenos comércios de roupas frequentemente realizam o controle de seus produto
 ## Público alvo
 O sistema será direcionado principalmente para proprietários e responsáveis pelo estoque de pequenos comércios de roupas que necessitam de uma maneira simples de acompanhar seus produtos e obter informações para auxiliar na gestão do estoque. 
 
-###Persona
+Persona
 *  Nome: Mariana Oliveira
 * Idade: 34 anos
 *  Profissão: Proprietária de uma pequena loja de roupas
 * Estabelecimento: Loja de roupas femininas de pequeno porte
   
-###Perfil:
+Perfil:
 Mariana administra sua loja praticamente sozinha e atualmente utiliza uma planilha para controlar os produtos disponíveis. Ela possui dificuldades para identificar rapidamente quais peças estão próximas de acabar e quais produtos possuem pouca saída. 
 
-###Objetivos:
+Objetivos:
 * Ter uma visão rápida do estoque;
 * Saber quais produtos possuem maior saída;
 * Identificar produtos com estoque baixo;
