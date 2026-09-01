@@ -29,7 +29,7 @@ Objetivos:
 * Evitar compras desnecessárias;
 * Tomar decisões de reposição com base em dados.
 
-###Dores:
+Dores:
 * Controle manual do estoque;
 * Dificuldade para encontrar informações rapidamente;
 * Falta de alertas sobre produtos acabando;
